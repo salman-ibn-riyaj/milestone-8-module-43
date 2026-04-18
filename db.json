@@ -1,0 +1,111 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "salman ghumal Headphones",
+      "category": "Electronics",
+      "price": 50.0,
+      "stock": 45,
+      "rating": 4.5,
+      "image": "https://i.imgur.com/ZANVnHE.jpeg",
+      "description": "Premium over-ear headphones with active noise cancellation and 30-hour battery life.",
+      "brand": "SoundPro",
+      "tags": ["audio", "wireless", "bluetooth"]
+    },
+    {
+      "id": 2,
+      "name": "Running Shoes",
+      "category": "Footwear",
+      "price": 89.99,
+      "stock": 120,
+      "rating": 4.3,
+      "image": "https://i.imgur.com/qNOjJje.jpeg",
+      "description": "Lightweight and breathable running shoes with cushioned sole for maximum comfort.",
+      "brand": "SpeedStep",
+      "tags": ["sports", "running", "shoes"]
+    },
+    {
+      "id": 3,
+      "name": "Ratman steel Water Bottle",
+      "category": "Kitchen",
+      "price": 30.0,
+      "stock": 20,
+      "rating": 4.7,
+      "image": "https://i.imgur.com/SqvLPCB.jpeg",
+      "description": "Double-wall insulated bottle that keeps drinks cold for 24 hours or hot for 12 hours.",
+      "brand": "HydroVault",
+      "tags": ["bottle", "eco-friendly", "insulated"]
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Gaming Keyboard",
+      "category": "Electronics",
+      "price": 74.99,
+      "stock": 60,
+      "rating": 4.6,
+      "image": "https://i.imgur.com/zHpMhLW.jpeg",
+      "description": "RGB backlit mechanical keyboard with tactile switches and anti-ghosting technology.",
+      "brand": "KeyForce",
+      "tags": ["gaming", "keyboard", "RGB"]
+    },
+    {
+      "id": 5,
+      "name": "Leather Crossbody Bag",
+      "category": "Accessories",
+      "price": 59.99,
+      "stock": 85,
+      "rating": 4.4,
+      "image": "https://i.imgur.com/0PgmAE3.jpeg",
+      "description": "Compact and stylish genuine leather bag with multiple compartments and adjustable strap.",
+      "brand": "UrbanCarry",
+      "tags": ["bag", "leather", "fashion"]
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "price": 350,
+      "image": "alchemist.jpg",
+      "rating": 4.9
+    },
+    {
+      "id": 2,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "price": 420,
+      "image": "atomic_habits.jpg",
+      "rating": 4.8
+    },
+    {
+      "id": 3,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Programming",
+      "price": 580,
+      "image": "clean_code.jpg",
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "category": "Finance",
+      "price": 390,
+      "image": "rich_dad.jpg",
+      "rating": 4.6
+    },
+    {
+      "id": 5,
+      "title": "Harry Potter",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "price": 450,
+      "image": "harry_potter.jpg",
+      "rating": 4.9
+    }
+  ]
+}
